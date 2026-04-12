@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Morshed Ahmed
+# Hi there 👋, I'm Morshed
 
 🎓 **Information Technology** graduate from University of Central Florida  
 💻 Full-Stack Developer | Problem Solver | Tech Enthusiast  
