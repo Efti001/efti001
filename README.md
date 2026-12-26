@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Morshed%20Ahmed&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" alt="header" />
+<h1>Hi, I'm Morshed 👋</h1>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=520&lines=UCF+Information+Technology+grad+%F0%9F%8E%93;Building+full-stack+web+%26+Android+apps;Python+%E2%80%A2+JavaScript+%E2%80%A2+Kotlin+%E2%80%A2+Go;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
@@ -47,6 +47,5 @@
 
 > _“Keep learning, keep building, and stay curious!”_
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
