@@ -17,8 +17,8 @@
 - 🎓 **Information Technology** graduate from the **University of Central Florida**
 - 💻 Full-stack developer who enjoys building real-world apps end to end — from APIs to UI
 - 📱 Currently building **[Noor Salah](https://github.com/Efti001/noor-salah-android)**, an offline-first Android app with Kotlin & Jetpack Compose
-- 🧠 Sharpening problem-solving skills daily on **[NeetCode](https://github.com/Efti001/neetcode-submissions-8eeeog4j)**
-- 🌱 Exploring backend development with **FastAPI** and **Go**
+<!-- - 🧠 Sharpening problem-solving skills daily on **[NeetCode](https://github.com/Efti001/neetcode-submissions-8eeeog4j)**
+- 🌱 Exploring backend development with **FastAPI** and **Go** -->
 
 ## 🛠️ Tech Stack
 
