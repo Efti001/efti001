@@ -17,8 +17,7 @@
 - 🎓 **Information Technology** graduate from the **University of Central Florida**
 - 💻 Full-stack developer who enjoys building real-world apps end to end — from APIs to UI
 - 📱 Currently building **[Noor Salah](https://github.com/Efti001/noor-salah-android)**, an offline-first Android app with Kotlin & Jetpack Compose
-<!-- - 🧠 Sharpening problem-solving skills daily on **[NeetCode](https://github.com/Efti001/neetcode-submissions-8eeeog4j)**
-- 🌱 Exploring backend development with **FastAPI** and **Go** -->
+- 🌱 Exploring backend development with **FastAPI** and **Go**
 
 ## 🛠️ Tech Stack
 
@@ -35,7 +34,6 @@
 | 🕌 **[Noor Salah](https://github.com/Efti001/noor-salah-android)** | Minimal, offline-first Android app for daily Salah tracking, location-based Adhan alerts, Qibla compass, weekly/monthly trackers, and Google cloud sync. | ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Compose](https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) |
 | 🌐 **[Portfolio v2](https://github.com/Efti001/portfolio-v2)** | My personal portfolio site — [live here](https://efti001.github.io/portfolio-v2/). | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
 | 🤖 **[JobCord](https://github.com/Efti001/JobCord)** | A Discord bot app. | ![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| 🧩 **[NeetCode Solutions](https://github.com/Efti001/neetcode-submissions-8eeeog4j)** | My solutions to NeetCode.io data structures & algorithms problems. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) |
 
 ## 📊 GitHub Activity
 
