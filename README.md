@@ -2,7 +2,7 @@
 
 # Morshed Ahmed
 
-**Software Engineer @ Deloitte** · Full-Stack & Android Developer
+**Software Engineer @ Deloitte** · Full-Stack Developer
 
 <p>
   <a href="https://morshed-a.vercel.app"><img src="https://img.shields.io/badge/Portfolio-090614?style=for-the-badge&logo=vercel&logoColor=00f5ff" alt="Portfolio" /></a>
@@ -22,13 +22,13 @@
 
 ---
 
-### Tech Stack
+<!-- ### Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,cs,kotlin,mysql&perline=8" alt="Languages" /><br/>
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,tailwind,bootstrap,postgres,mongodb&perline=8" alt="Frameworks and Databases" /><br/>
   <img src="https://skillicons.dev/icons?i=aws,firebase,docker,git,github,linux,vercel,vite&perline=8" alt="Cloud and Tools" />
-</p>
+</p> -->
 
 ---
 
