@@ -12,7 +12,7 @@
 
 </div>
 
-## 👋 About Me
+## About Me
 
 - 🎓 **Information Technology** graduate from the **University of Central Florida**
 - 💻 Full-stack developer who enjoys building real-world apps end to end — from APIs to UI
@@ -27,7 +27,7 @@
   <img src="https://skillicons.dev/icons?i=docker,aws,git,github,vercel,linux,vscode&perline=7" alt="Tools" />
 </p> -->
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
