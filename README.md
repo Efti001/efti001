@@ -1,49 +1,54 @@
 <div align="center">
 
-<h1>Hi, I'm Morshed 👋</h1>
+# Morshed Ahmed
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=520&lines=UCF+Information+Technology+grad+%F0%9F%8E%93;Building+full-stack+web+%26+Android+apps;Python+%E2%80%A2+JavaScript+%E2%80%A2+Kotlin+%E2%80%A2+Go;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" /></a>
+**Software Engineer @ Deloitte** · Full-Stack & Android Developer
 
 <p>
-  <a href="https://morshed-a.vercel.app"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://morshed-a.vercel.app"><img src="https://img.shields.io/badge/Portfolio-090614?style=for-the-badge&logo=vercel&logoColor=00f5ff" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/efti"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:gmorshedahmed@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
 
-## About Me
+---
 
-- 🎓 **Information Technology** graduate from the **University of Central Florida**
-- 💻 Full-stack developer who enjoys building real-world apps end to end — from APIs to UI
-- 📱 Currently building **[Noor Salah](https://github.com/Efti001/noor-salah-android)**, an offline-first Android app with Kotlin & Jetpack Compose
-- 🌱 Exploring backend development with **FastAPI** and **Go**
+### About
 
-<!-- ## 🛠️ Tech Stack
+- **Software Engineer at Deloitte** — building internal Python, AWS, and MySQL tools, automated onboarding workflows, and SQL / Power BI analytics supporting federal healthcare operations.
+- **B.S. in Information Technology** from the University of Central Florida; previously Technical Analyst at UCF Foundation, Inc.
+- Currently building **[Noor Salah](https://github.com/Efti001/noor-salah-android)**, an offline-first Android app in Kotlin & Jetpack Compose.
+
+---
+
+### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,kotlin,go,html,css&perline=7" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,androidstudio,firebase,mysql&perline=7" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,vercel,linux,vscode&perline=7" alt="Tools" />
-</p> -->
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,cs,kotlin,mysql&perline=8" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,tailwind,bootstrap,postgres,mongodb&perline=8" alt="Frameworks and Databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,firebase,docker,git,github,linux,vercel,vite&perline=8" alt="Cloud and Tools" />
+</p>
 
-## Featured Projects
+---
+
+### Featured Projects
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| 🕌 **[Noor Salah](https://github.com/Efti001/noor-salah-android)** | Minimal, offline-first Android app for daily Salah tracking, location-based Adhan alerts, Qibla compass, weekly/monthly trackers, and Google cloud sync. | ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Compose](https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) |
-| 🌐 **[Portfolio v2](https://github.com/Efti001/portfolio-v2)** | My personal portfolio site — [live here](https://morshed-a.vercel.app). | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| 🤖 **[JobCord](https://github.com/Efti001/JobCord)** | A Discord bot app. | ![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **[Noor Salah](https://github.com/Efti001/noor-salah-android)** | Minimal, offline-first Android app for daily Salah tracking, location-based Adhan alerts, Qibla compass, weekly/monthly trackers, and Google cloud sync. | ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Compose](https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) |
+| **[Animus Arcade Portfolio](https://github.com/Efti001/portfolio-v2)** | Assassin's Creed x Retro Arcade personal portfolio — [live at morshed-a.vercel.app](https://morshed-a.vercel.app). | ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **[iShout](https://ishout.party)** | Live classroom collaboration platform for real-time instructor broadcasts, student messaging, JWT auth, and PostgreSQL persistence. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **[JobCord](https://github.com/Efti001/JobCord)** | Discord bot that sends job application reminders directly in chat. | ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 
-## 📊 GitHub Activity
+---
+
+### GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Efti001&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<div align="center">
-
-> _“Keep learning, keep building, and stay curious!”_
-
-
-</div>
+<p align="center">
+  <em>Nothing is impossible; everything is engineered.</em>
+</p>
