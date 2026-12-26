@@ -2,7 +2,7 @@
 
 # Morshed Ahmed
 
-**Software Engineer @ Deloitte** · Full-Stack Developer
+**Software Engineer** · Full-Stack Developer
 
 <p>
   <a href="https://morshed-a.vercel.app"><img src="https://img.shields.io/badge/Portfolio-090614?style=for-the-badge&logo=vercel&logoColor=00f5ff" alt="Portfolio" /></a>
