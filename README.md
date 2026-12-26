@@ -19,13 +19,13 @@
 - 📱 Currently building **[Noor Salah](https://github.com/Efti001/noor-salah-android)**, an offline-first Android app with Kotlin & Jetpack Compose
 - 🌱 Exploring backend development with **FastAPI** and **Go**
 
-## 🛠️ Tech Stack
+<!-- ## 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,python,kotlin,go,html,css&perline=7" alt="Languages" /><br/>
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,androidstudio,firebase,mysql&perline=7" alt="Frameworks" /><br/>
   <img src="https://skillicons.dev/icons?i=docker,aws,git,github,vercel,linux,vscode&perline=7" alt="Tools" />
-</p>
+</p> -->
 
 ## 🚀 Featured Projects
 
